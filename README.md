@@ -1,116 +1,112 @@
 # Portal de Notícias
 
-Portal estático de notícias de tecnologia desenvolvido com HTML e CSS. O projeto apresenta uma página em tema escuro, construída com CSS Grid e organizada em seções de destaques, matérias mais lidas, inteligência artificial e conteúdo complementar.
+**Protótipo de um portal de notícias de tecnologia**, desenvolvido em HTML e CSS puros. Layout em grade com tema escuro, cabeçalho com categorias, seção de destaques, "mais lidas da semana", destaques de inteligência artificial e barra lateral com sugestões.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Publicado-181717?style=for-the-badge&logo=github)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![CSS Grid](https://img.shields.io/badge/CSS-Grid-0f766e?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Desktop%20concluído%20%7C%20Responsivo%20em%20breve-f59e0b?style=flat-square)
 
-**[Acessar demonstração](https://ademirsandrini.github.io/Portal-de-Noticias/)**
+**[Acessar página publicada](https://ademirsandrini.github.io/Portal-de-Noticias/)**
 
-## Sobre o projeto
+> **English version:** A tech news portal prototype built with semantic HTML and modular CSS — CSS Grid layout, dark theme, design tokens and reusable utility classes. Mobile responsiveness is planned next.
 
-Esta página foi criada como exercício prático de desenvolvimento front-end, acompanhando a formação da [Rocketseat](https://www.rocketseat.com.br/).
+---
 
-O projeto utiliza HTML semântico e uma arquitetura modular de CSS, com foco em:
+## 📋 Sobre o projeto
 
-- Estruturação semântica da página
-- CSS Grid com áreas nomeadas
-- Variáveis CSS para cores, tipografia e estilos compartilhados
-- Classes utilitárias para layout e tamanhos de texto
-- Organização dos estilos por responsabilidade
-- Biblioteca de imagens e ícones em assets locais
+Página de prática desenvolvida com acompanhamento da formação **Rocketseat (Discover/Explorer)**, com foco em:
 
-## Seções
+- Estruturação de página com HTML semântico
+- Organização de CSS em arquivos por responsabilidade
+- Sistema de variáveis (design tokens) para cores e tipografia
+- Layout com **CSS Grid** e `grid-template-areas`
+- Classes utilitárias para reaproveitar estilos (abordagem utility-first)
 
-| Seção                   | Conteúdo                                                              |
-| ----------------------- | --------------------------------------------------------------------- |
-| Cabeçalho               | Menu principal, busca e categorias de tecnologia                      |
-| Destaques               | Manchete principal e grade de matérias com gradiente sobre as imagens |
-| Mais lidas              | Quatro matérias em destaque com tags de categoria                     |
-| Inteligência Artificial | Lista de notícias relacionadas a IA                                   |
-| Barra lateral           | Banner promocional e seção "Viu isso aqui?"                           |
+O visual foi pensado primeiro para desktop; a adaptação para telas menores é o próximo passo do projeto.
 
-## Tecnologias
+## 🗞️ Seções da página
 
-- HTML5
-- CSS3
-- CSS Grid e Flexbox
-- CSS nesting
-- Google Fonts — Archivo
-- Prettier
-- GitHub Pages
+| Seção | Conteúdo |
+| --- | --- |
+| **Header** | Menu principal (busca e categorias) com navegação secundária de temas de tecnologia |
+| **Destaques** | Manchete em largura ampla + grade de matérias menores com overlay de gradiente |
+| **Mais lidas da semana** | Lista de quatro matérias em coluna com tag de categoria sobre a imagem |
+| **Destaques de IA** | Matérias com texto e imagem em linhas alternadas |
+| **Barra lateral** | Banner de divulgação + seção "Viu isso aqui?" com sugestões curtas |
 
-## Como executar
+## 🛠️ Tecnologias e técnicas aplicadas
 
-Não há processo de build ou dependências de runtime. O projeto pode ser aberto diretamente no navegador.
+- **HTML5 semântico** — `header`, `nav`, `main`, `aside`, `figure`, `figcaption`, `article`
+- **CSS3** — variáveis no `:root`, Grid Layout com áreas nomeadas, Flexbox, `object-fit`, `aspect-ratio`, pseudo-elementos e transições de hover
+- **CSS modular** — separação em `global`, `utility`, `header` e `sections`, importados pelo `index.css`
+- **Tipografia** — fonte Archivo carregada do Google Fonts, com escala definida em variáveis
+- **Acessibilidade básica** — textos `alt` descritivos nas imagens e idioma definido em `pt-BR`
+- **Publicação** — hospedado no GitHub Pages
+
+## ▶️ Como executar localmente
+
+Não há dependências para instalar:
 
 ```bash
+# 1. Clone o repositório
 git clone https://github.com/ademirsandrini/Portal-de-Noticias.git
+
+# 2. Acesse a pasta
 cd Portal-de-Noticias
+
+# 3. Abra o arquivo index.html no navegador
 ```
 
-Em seguida, abra `index.html`.
+## 📁 Estrutura de arquivos
 
-Para instalar o Prettier e formatar os arquivos do projeto:
-
-```bash
-npm install
-npm run format
 ```
-
-## Estrutura
-
-```text
 Portal-de-Noticias/
-├── index.html
-├── package.json
-├── package-lock.json
-├── assets/
-│   ├── Ads.png
-│   ├── Logo.svg
-│   ├── icons/
-│   └── images/
-└── styles/
-    ├── index.css
-    ├── global.css
-    ├── utility.css
-    ├── header.css
-    └── sections.css
+├── index.html            # Estrutura completa da página
+├── styles/
+│   ├── index.css         # Entrada: importa os demais arquivos CSS
+│   ├── global.css        # Reset, variáveis (tokens) e base do layout
+│   ├── utility.css       # Classes utilitárias (grid, gaps, tamanhos de texto)
+│   ├── header.css        # Estilos dos menus principal e secundário
+│   └── sections.css      # Estilos de cada seção (featured, weekly, ai, aside)
+└── assets/
+    ├── Logo.svg
+    ├── icons/            # Ícones de menu, busca e setas
+    ├── images/           # Capas das matérias
+    └── Ads.png           # Banner lateral
 ```
 
-## Personalização
+## 🎨 Como personalizar
 
-- Cores, tipografia e estilos base: `styles/global.css`
-- Cabeçalhos e menus: `styles/header.css`
-- Seções e cards: `styles/sections.css`
-- Classes reutilizáveis: `styles/utility.css`
-- Conteúdo das notícias: `index.html`
-- Imagens das matérias: `assets/images/`
+- **Cores e tipografia:** edite as variáveis no `:root` de `styles/global.css`
+- **Textos e matérias:** altere os conteúdos diretamente em `index.html`
+- **Imagens:** substitua os arquivos dentro de `assets/images/` mantendo os nomes referenciados no HTML
 
-## Publicação
+## 🧭 Status e próximos passos
 
-O projeto está publicado pelo GitHub Pages na branch `main`, sem configuração adicional de build.
-
-## Status
-
-- [x] Estrutura HTML semântica
-- [x] Layout principal em CSS Grid
-- [x] Seções de destaques, notícias da semana e IA
-- [x] Estilos organizados em arquivos modulares
+- [x] Estrutura HTML completa
+- [x] Estilização das seções no layout desktop
+- [x] Organização modular do CSS
 - [x] Publicação no GitHub Pages
-- [ ] Responsividade para dispositivos móveis e tablets
-- [ ] Interações funcionais em menus e links
+- [ ] Adaptação responsiva (breakpoints mobile/tablet)
+- [ ] Menu de categorias comportável em telas pequenas
+- [ ] README e descrição do repositório
 
-## Contribuição
+## 🤝 Contribuição
 
-1. Faça um fork do repositório
-2. Crie uma branch para sua alteração
-3. Envie um pull request descrevendo a proposta
+Sugestões e pull requests são bem-vindos: faça um fork, crie uma branch com a alteração e abra um PR explicando a mudança.
 
-## Autor
+## 📄 Licença
 
-**Ademir Thiago Sandrini**
+Distribuído sob a licença **MIT** — utilize e adapte o projeto mantendo os créditos ao autor.
 
-- [GitHub](https://github.com/ademirsandrini)
-- [LinkedIn](https://www.linkedin.com/in/ademir-thiago-sandrini-2984454a/)
+## 👤 Autor
+
+**Ademir Thiago Sandrini** — Desenvolvedor front-end em formação
+
+- GitHub: [@ademirsandrini](https://github.com/ademirsandrini)
+- LinkedIn: [in/ademir-thiago-sandrini](https://www.linkedin.com/in/ademir-thiago-sandrini-2984454a/)
+
+---
+
+🖥️ Projeto desenvolvido com acompanhamento da [Rocketseat](https://www.rocketseat.com.br/).
