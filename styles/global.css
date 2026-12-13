@@ -77,12 +77,12 @@ main {
       "weekly"
       "ai"
       "aside";
-    row-gap: 48px;
+    row-gap: 32px;
   }
 }
 
 @media (max-width: 480px) {
   main {
-    margin-block: 24px;
+    margin-block: 16px;
   }
 }

@@ -25,6 +25,15 @@
 }
 
 @media (max-width: 768px) {
+
+  #primary {
+    padding-block: 16px;
+  }
+
+  #primary div:nth-child(2) img {
+    width: 100px;
+  }
+
   #primary strong {
     display: none;
   }
@@ -34,11 +43,18 @@
     gap: 24px;
     overflow-x: auto;
     white-space: nowrap;
+    scrollbar-width: none;
   }
+
+  #secondary::-webkit-scrollbar {
+    display: none;
+  }
+
 }
 
 @media (max-width: 480px) {
   #secondary {
     gap: 16px;
   }
+
 }

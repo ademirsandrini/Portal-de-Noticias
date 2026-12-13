@@ -1,7 +1,20 @@
+.content-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 4px;
+  color: var(--text-color-primary);
+  background-color: var(--brand-color-dark);
+  font: 600 10px/1 var(--font-family);
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
 section header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
   border-top: 1px solid var(--stroke-color);
-  padding-block: 12px 24px;
-  font: var(--text-span);
 
   a {
     justify-self: end;
@@ -58,9 +71,21 @@ section header {
 }
 
 #weekly {
+
+  figure {
+    position: relative;
+  }
+
+  .content-tag {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+  }
+
   grid-area: weekly;
 
-  & > div {
+  &>div {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
@@ -69,6 +94,11 @@ section header {
     height: auto;
     aspect-ratio: 16 / 9;
     object-fit: cover;
+  }
+
+  p {
+    margin-top: 8px;
+    font: var(--h2);
   }
 }
 
@@ -110,17 +140,18 @@ aside {
     grid-auto-flow: row;
   }
 
-  #featured > .card {
+  #featured>.card {
     min-height: 320px;
   }
 
-  #weekly > div {
+  #weekly>div {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   #ai article {
     grid-template-columns: minmax(0, 1fr) 176px;
   }
+
 }
 
 @media (max-width: 480px) {
@@ -128,28 +159,70 @@ aside {
     grid-auto-flow: row;
   }
 
-  #weekly > div {
+  #featured h2 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
+
+  #weekly>div {
     grid-template-columns: 1fr;
+    gap: 32px;
   }
 
   #ai article {
-    grid-template-columns: 1fr;
+    grid-template-columns: 72px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  #ai article>div:first-child {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  #ai article>div:last-child {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   #ai article img {
-    width: 100%;
+    width: 72px;
   }
 
-  #more article {
-    grid-template-columns: 72px minmax(0, 1fr);
+  #ai article h3,
+  #ai article p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 
-  #featured > div {
+  #ai article h3 {
+    -webkit-line-clamp: 2;
+  }
+
+  #ai article p {
+    -webkit-line-clamp: 4;
+  }
+
+  #more article h3 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  #featured>div {
     grid-template-columns: 1fr;
   }
 
+  #featured>.card:first-child {
+    height: 416px;
+    min-height: 0;
+  }
+
   #featured .card {
-    min-height: 220px;
+    min-height: 200px;
   }
 
   #featured figcaption {
