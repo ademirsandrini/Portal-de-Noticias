@@ -5,11 +5,11 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![CSS Grid](https://img.shields.io/badge/CSS-Grid-0f766e?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Desktop%20concluído%20%7C%20Responsivo%20em%20breve-f59e0b?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Desktop%20e%20responsivo%20concluídos-2ea44f?style=flat-square)
 
 **[Acessar página publicada](https://ademirsandrini.github.io/Portal-de-Noticias/)**
 
-> **English version:** A tech news portal prototype built with semantic HTML and modular CSS — CSS Grid layout, dark theme, design tokens and reusable utility classes. Mobile responsiveness is planned next.
+> **English version:** A responsive tech news portal prototype built with semantic HTML and modular CSS — CSS Grid layout, dark theme, design tokens and reusable utility classes.
 
 ---
 
@@ -23,23 +23,24 @@ Página de prática desenvolvida com acompanhamento da formação **Rocketseat (
 - Layout com **CSS Grid** e `grid-template-areas`
 - Classes utilitárias para reaproveitar estilos (abordagem utility-first)
 
-O visual foi pensado primeiro para desktop; a adaptação para telas menores é o próximo passo do projeto.
+O layout adapta-se a telas menores com breakpoints para tablets e celulares, incluindo navegação horizontal para as categorias.
 
 ## 🗞️ Seções da página
 
-| Seção | Conteúdo |
-| --- | --- |
-| **Header** | Menu principal (busca e categorias) com navegação secundária de temas de tecnologia |
-| **Destaques** | Manchete em largura ampla + grade de matérias menores com overlay de gradiente |
-| **Mais lidas da semana** | Lista de quatro matérias em coluna com tag de categoria sobre a imagem |
-| **Destaques de IA** | Matérias com texto e imagem em linhas alternadas |
-| **Barra lateral** | Banner de divulgação + seção "Viu isso aqui?" com sugestões curtas |
+| Seção                    | Conteúdo                                                                                    |
+| ------------------------ | ------------------------------------------------------------------------------------------- |
+| **Header**               | Menu principal (busca e categorias) com navegação secundária de temas de tecnologia         |
+| **Destaques**            | Manchete em largura ampla + grade de matérias menores com overlay de gradiente              |
+| **Mais lidas da semana** | Grade de quatro matérias que se adapta a telas menores, com tag de categoria sobre a imagem |
+| **Destaques de IA**      | Matérias com texto e imagem em linhas alternadas                                            |
+| **Barra lateral**        | Banner de divulgação + seção "Viu isso aqui?" com sugestões curtas                          |
 
 ## 🛠️ Tecnologias e técnicas aplicadas
 
 - **HTML5 semântico** — `header`, `nav`, `main`, `aside`, `figure`, `figcaption`, `article`
 - **CSS3** — variáveis no `:root`, Grid Layout com áreas nomeadas, Flexbox, `object-fit`, `aspect-ratio`, pseudo-elementos e transições de hover
 - **CSS modular** — separação em `global`, `utility`, `header` e `sections`, importados pelo `index.css`
+- **Layout responsivo** — breakpoints em `768px` e `480px` para adaptar as seções, os artigos e o menu de categorias
 - **Tipografia** — fonte Archivo carregada do Google Fonts, com escala definida em variáveis
 - **Acessibilidade básica** — textos `alt` descritivos nas imagens e idioma definido em `pt-BR`
 - **Publicação** — hospedado no GitHub Pages
@@ -88,9 +89,10 @@ Portal-de-Noticias/
 - [x] Estilização das seções no layout desktop
 - [x] Organização modular do CSS
 - [x] Publicação no GitHub Pages
-- [ ] Adaptação responsiva (breakpoints mobile/tablet)
-- [ ] Menu de categorias comportável em telas pequenas
-- [ ] README e descrição do repositório
+- [x] Adaptação responsiva (breakpoints mobile/tablet)
+- [x] Menu de categorias com rolagem horizontal em telas pequenas
+- [x] README atualizado
+- [ ] Descrição do repositório
 
 ## 🤝 Contribuição
 
