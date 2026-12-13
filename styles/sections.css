@@ -22,6 +22,7 @@ section header {
 
 #featured {
   grid-area: featured;
+
   img {
     height: 100%;
     object-fit: cover;
@@ -60,39 +61,28 @@ section header {
   grid-area: weekly;
 
   & > div {
-    grid-template-columns: repeat(4, 292px);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   img {
-    height: 160px;
-  }
-
-  figure {
-    position: relative;
-
-    .content-tag {
-      position: absolute;
-      top: 8px;
-      left: 8px;
-    }
-
-    p {
-      margin-top: 8px;
-      font-weight: 800;
-    }
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
   }
 }
 
 #ai {
   grid-area: ai;
+
   img {
     width: 176px;
-    aspect-ratio: 1/1;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
   }
 
   h3 {
-    margin-block: 8px, 4px;
+    margin-block: 8px 4px;
   }
 }
 
@@ -111,5 +101,58 @@ aside {
     width: 72px;
     aspect-ratio: 1/1;
     object-fit: cover;
+  }
+}
+
+@media (max-width: 768px) {
+  #featured {
+    grid-template-columns: 1fr;
+    grid-auto-flow: row;
+  }
+
+  #featured > .card {
+    min-height: 320px;
+  }
+
+  #weekly > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #ai article {
+    grid-template-columns: minmax(0, 1fr) 176px;
+  }
+}
+
+@media (max-width: 480px) {
+  #featured {
+    grid-auto-flow: row;
+  }
+
+  #weekly > div {
+    grid-template-columns: 1fr;
+  }
+
+  #ai article {
+    grid-template-columns: 1fr;
+  }
+
+  #ai article img {
+    width: 100%;
+  }
+
+  #more article {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  #featured > div {
+    grid-template-columns: 1fr;
+  }
+
+  #featured .card {
+    min-height: 220px;
+  }
+
+  #featured figcaption {
+    padding: 16px;
   }
 }

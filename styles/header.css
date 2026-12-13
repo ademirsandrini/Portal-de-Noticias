@@ -23,3 +23,22 @@
   border-inline: none;
   justify-content: space-between;
 }
+
+@media (max-width: 768px) {
+  #primary strong {
+    display: none;
+  }
+
+  #secondary {
+    display: flex;
+    gap: 24px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  #secondary {
+    gap: 16px;
+  }
+}
